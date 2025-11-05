@@ -45,7 +45,8 @@ Pantalla 3: Favoritos
 
 **Mockups**
 
-<img width="721" height="377" alt="image" src="https://github.com/user-attachments/assets/1e6a9b89-7d28-4d91-b9a7-360296f6330b" />
+<img width="677" height="437" alt="image" src="https://github.com/user-attachments/assets/d3aba587-37e3-4905-9cc1-5f397cd185e6" />
+
 
 **Referencias**
 
